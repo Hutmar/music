@@ -11,7 +11,7 @@
 akkordeon = \relative c' {
   c4 c c8 d es f | es4 d d2 | d4 d d8 es f g | f4 es es2 | \break
   e4 e e8 f g e | g4 f f2  | es4 c8 d es4 d8 c | d2. r4 | \break
-  g4 g g d8 es | f4 f f c8 d | es4 es es  d8 c | d2 g | \break
+  g4 g g d8 es | f4 f f c8 d | es4 es es  d8 c | d2 \< g \! \f | \break
   g4 g g d8 es | f4 f f c8 d | es4 d8 c d4 es8 d| c2 c4 r4 | \break    
 }
 
@@ -44,15 +44,18 @@ kontrabass = {
   c8 c c c c c es es | f f f f f f as as  |c8 c c c es es es es | g,4 d c4 r4  | \break
 }
 
-clarinette = {
-	R1*16
+clarinet = \relative c' {
+  d4 d d8 e f g | f4 e e2 | e4 e e8 f g a | g4 f f2 | \break
+  fis4 fis fis8 g a fis | a4 g g2  | f4 d8 e f4 e8 d | e2. r4 | \break
+  a8-. a-. a-. a-. a-. a-. e8 f | g8-. g-. g-. g-. g-. g-. d8 e | f8-. f-. f-. f-. f-. f-. e8 d | e2\<( a ) \! \f | \break
+  a8-. a-. a-. a-. a-. a-. e8 f | g8-. g-. g-. g-. g-. g-. d8 e | f4 e8 d e4 f8 e | d2 d'4 r4 | \break    
 }
 
 sax = \relative c' {
-	f'8 r f r f4( e8 d8) | e2 f4( g4) | g4 g g4(f8 e) | e4( d) \acciaccatura e8 d2 | \break
-	c'8 r c r c c d a | g4 d d2 | f8 r e8( d e4) f8( g) | a2. r4 | \break
-	c8 c c c c c b8( a) | b b b b b b a8( g) | a a a a a a g8( f) | e2( a2) \break
-	e8 e e e e e e( c) | d d d d d d d( h)	| c8 c g( f) g g f( c) | d2 r2 | \break
+	f'8 r f r f r e8( d8) | a'4( g) r8 g8( a4) | g8 r g r g r f8( e) | e4( d) \acciaccatura e8 d2 | \break
+	c'8 r c r c r d( a) | a4( d,) d2 | f8 r e8( d e) r f8( g) | a2. r4 | \break
+	r8 c8 r c r c b( a) | r b r b r b a8( g) | r a r a r a g8( f) | e2\<( a2)\!\f \break
+	r8 f r f r f f( c) | r d r d r d d( b)	| r8 c g( f) r g f( c) | d2 r2 | \break
 }
 
 global = {
@@ -97,15 +100,20 @@ metronomMidi = {
 	}
 	
 	\new Staff \with {
+      instrumentName = "Violine"
+	  shortInstrumentName = "Violine"
+    } { 
+		\clef treble
+		\transpose c c' \kontrabass 
+	}
+	
+	\new Staff \with {
       instrumentName = #"Clarinette"
       shortInstrumentName = #"Clarinette"
     } {
 	
-	\transpose c d {
-		% \transposition b
-		\global
-		\akkordeon
-	}
+	\global
+	\clarinet
   }
 	
 	\new Staff \with {
@@ -115,7 +123,6 @@ metronomMidi = {
       % midiPanPosition = #0.2
     } { 
 		\global
-		\transposition b
 		\sax 
 	}
   >>
@@ -169,17 +176,25 @@ metronomMidi = {
     }
 	
 	\new Staff \with {
+	  midiInstrument = #"violin"
+	  midiMinimumVolume = #0.8
+	  midiMaximumVolume = #1.0
+	  midiPanPosition = #0.0
+    } {
+	  R1
+      \transpose c c'' \kontrabass
+    }
+	
+	\new Staff \with {
       midiInstrument = #"clarinet" 
 	  midiMinimumVolume = #0.8
 	  midiMaximumVolume = #0.7
       midiPanPosition = #0.3
     } {
 	
-	\transpose c d {
-		\transposition b
-		R1
-		\akkordeon
-	}
+	\transposition b
+	R1
+	\clarinet
 	}
 	
 	\new Staff \with {
