@@ -3,7 +3,7 @@
 \header {
   title = "Balkan-Tanz"
   composer = "Alexander Jekic"
-  subtitle = "Arrangement von Reini"
+  subtitle = "Arrangiert von Reinhard Weismann"
 }
 
 \language "deutsch"
@@ -41,7 +41,7 @@ kontrabass = {
   c8 r8 e8 r8 g,4 c8 d8 | f4 c4 f4 g4  |g,8 r8 d8 r8 g,4 c8 d8 | c4 g4 c4 es4  | \break
   c8 r8 c8 r8 g,4 c8 d8 | f4 c4 f4 g4  |c8 r8 e8 r8 f,4 c8 g,8 | g,4 d4 g4 r4  | \break
   c8 c c c c c es es | f f f f f f as as  |c8 c c c c c es es | g g g g d d d d  | \break
-  c8 c c c c c es es | f f f f f f as as  |c8 c c c es es es es | g,4 r8 d8 c4 r4  | \break
+  c8 c c c c c es es | f f f f f f as as  |c8 c c c es es es es | g,4 d c4 r4  | \break
 }
 
 clarinette = {
@@ -61,15 +61,22 @@ global = {
   \tempo 4 = 110
 }
 
+metronomMidi = {
+  \time 4/4
+  \tempo 4 = 110
+  \repeat unfold 17 {
+    \drummode {
+      hiwoodblock4 hiwoodblock4 hiwoodblock4 hiwoodblock4
+    }
+  }
+}
+
 \score {
   <<
     
     \new PianoStaff \with {
       instrumentName = "Akkordeon"
       shortInstrumentName = "Akkordeon"
-	  midiInstrument = #"accordion" 
-	  midiMaximumVolume = #0.8
-	  midiPanPosition = #-0.2
     } <<
       \new Staff {
 	    \global
@@ -84,11 +91,6 @@ global = {
     \new Staff \with {
       instrumentName = "Kontrabass"
 	  shortInstrumentName = "Kontrabass"
-	  % midiInstrument = #"contrabass" 
-	  midiInstrument = #"acoustic bass"
-	  midiMinimumVolume = #0.8
-	  midiMaximumVolume = #1.0
-	  midiPanPosition = #0.0
     } { 
 		\clef bass
 		\kontrabass 
@@ -97,14 +99,10 @@ global = {
 	\new Staff \with {
       instrumentName = #"Clarinette"
       shortInstrumentName = #"Clarinette"
-	  midiInstrument = #"clarinet" 
-	  midiMinimumVolume = #0.9
-	  midiMinimumVolume = #1.0
-      midiPanPosition = #0.3
     } {
 	
 	\transpose c d {
-		\transposition b
+		% \transposition b
 		\global
 		\akkordeon
 	}
@@ -113,8 +111,8 @@ global = {
 	\new Staff \with {
       instrumentName = "Sax"
 	  shortInstrumentName = "Sax"
-	  midiInstrument = #"tenor sax" 
-      midiPanPosition = #0.2
+	  % midiInstrument = #"tenor sax" 
+      % midiPanPosition = #0.2
     } { 
 		\global
 		\transposition b
@@ -126,11 +124,73 @@ global = {
     short-indent = 2\cm % Einzug aller Folgesysteme (muss gleich sein!)
   }
   
-  \midi {
-    \context {
-      \Score
-      % Hier wird das Tempo für das gesamte Stück (alle Stimmen) gesetzt
-      % tempoWholesPerMinute = #(ly:make-moment 60 4)
+  %\midi {
+  %  \context {
+  %    \Score
+  %    % Hier wird das Tempo für das gesamte Stück (alle Stimmen) gesetzt
+  %    % tempoWholesPerMinute = #(ly:make-moment 60 4)
+  %  }
+  %}
+}
+
+\score {
+  <<
+    \new DrumStaff {
+      \metronomMidi
     }
-  }
+
+    \new Staff \with {
+	  midiInstrument = #"accordion" 
+	  midiMaximumVolume = #0.7
+	  midiPanPosition = #-0.2
+	} {
+	  R1
+      \akkordeon
+    }
+
+    \new Staff \with {
+	  midiInstrument = #"accordion" 
+	  midiMaximumVolume = #0.7
+	  midiPanPosition = #-0.2
+	} {
+	  R1
+      \akkordeonBass
+    }
+
+    \new Staff \with {
+	  % midiInstrument = #"contrabass" 
+	  midiInstrument = #"acoustic bass"
+	  midiMinimumVolume = #0.8
+	  midiMaximumVolume = #1.0
+	  midiPanPosition = #0.0
+    } {
+	  R1
+      \transpose c c, \kontrabass
+    }
+	
+	\new Staff \with {
+      midiInstrument = #"clarinet" 
+	  midiMinimumVolume = #0.8
+	  midiMaximumVolume = #0.7
+      midiPanPosition = #0.3
+    } {
+	
+	\transpose c d {
+		\transposition b
+		R1
+		\akkordeon
+	}
+	}
+	
+	\new Staff \with {
+	  midiInstrument = #"tenor sax" 
+	  midiMaximumVolume = #0.6
+      midiPanPosition = #0.2
+    } { 
+		R1
+		\transposition b
+		\sax 
+	}
+  >>
+  \midi { }
 }

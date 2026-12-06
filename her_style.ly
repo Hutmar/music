@@ -86,7 +86,6 @@ metronomMidi = {
       \new Staff {
 	    \global
 		\akkordeon 
-		\bar ":|."
 	  }
       \new Staff {
 		\akkordeonBass 

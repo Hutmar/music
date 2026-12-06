@@ -26,11 +26,20 @@ global = {
 }
 
 akkordeon = \relative c''' {
-  r1 | r1 | g8-> r r4 g8-> r r4 | g8-> r g-> r g-> r g-> r | e2. \mp ~e8 e-.| \break
+  r1 | r1 | g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r | e2. \mp ~e8 e-.| \break
   e2. ~e8 e-.| e2. ~e8 e-.| e2. ~e8 e-.|  a2. ~a8 a-.| \break
   a2. ~a8 a-.| d8 r r4 r2 | r1 | e,2. ~e8 e-. | \break
   e2. ~e8 e-. |e2. ~e8 e-. |e2. ~e8 e-. |a2. ~a8 a-. | \break
-  
+  a2. ~a8 a-.| d8 r r4 r2 | r1 | r8 c r c r g r g | \break
+  e8-. e-- r8 e-. e2-- | a2 a2 | h4-. h-. h-- r |  e,2. ~e8 e-.| \break 
+  e2. ~e8 e-.|e2. ~e8 e-.|e2. ~e8 e-.|a2. ~a8 a-.|\break
+  a2. ~a8 a-.| d8 r r4 r2 | r1 | e,8.-.\mp e16-> ~ e4 e8.-. e16-> ~ e4 | \break
+  \repeat unfold 3 { e8.-.\mp e16-> ~ e4 e8.-. e16-> ~ e4 |} a8.-.\mp a16-> ~ a4 a8.-. a16-> ~ a4 |\break
+  r8 \< c, c f f a a c  \! | d8 r8 r4 r2 | g,8-> r g-> r g-> r g-> r |  e2. \mp ~e8 e-. |\break
+   e2. ~e8 e-.| e2. ~e8 e-.| e2. ~e8 e-.|  a2. ~a8 a-.|a2. ~a8 a-.| \break
+   g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r |a-. a-- r a-. g2--|e8-. e-- r e-. e2--|\break
+   c'2 a2 | h4-. h-. h-- r| \break
+   
 }
 
 akkordeonBass = {
@@ -45,6 +54,39 @@ akkordeonBass = {
   \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } |
   \repeat unfold 2 { \repeat unfold 4 { r8 <c e a>8_\markup \center-column {"am"}  } | } 
   \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | \break
+  \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | 
+  <d g h>8_\markup \center-column {"g"} r8 r4 r2 | r1 |  
+  \repeat unfold 2 { r8 <f a c>8_\markup \center-column {"f"}  } 
+  \repeat unfold 2 { r8 <c e g>8_\markup \center-column {"c"}  } | \break
+  \repeat unfold 2 { r8 <c e a>8_\markup \center-column {"am"}  } 
+  \repeat unfold 2 { r8 <c e g>8_\markup \center-column {"c"}  } | 
+  \repeat unfold 2 { r8 <f a c>8_\markup \center-column {"f"}  } 
+  \repeat unfold 2 { r8 <d fis a c>8_\markup \center-column {"d7"}  } |
+  <d g h>4_\markup \center-column {"g"} <g h>4 <d f g h>4_\markup \center-column {"g7"} r4 | 
+   \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } | \break
+  \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } |
+  \repeat unfold 2 { \repeat unfold 4 { r8 <c e a>8_\markup \center-column {"am"}  } | } 
+  \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | \break
+  \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | 
+  <d g h>8_\markup \center-column {"g"} r8 r4 r2 | r1 |  
+  \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } | \break
+   \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } |
+  \repeat unfold 2 { \repeat unfold 4 { r8 <c e a>8_\markup \center-column {"am"}  } | } 
+  \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | \break
+  \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | 
+  <d g h>8_\markup \center-column {"g"} r8 r4 r2 | r1 |  
+  \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } | \break
+  \repeat unfold 4 { r8 <c e g>8_\markup \center-column {"c"}  } |
+  \repeat unfold 2 { \repeat unfold 4 { r8 <c e a>8_\markup \center-column {"am"}  } | } 
+  \repeat unfold 2 { \repeat unfold 4 { r8 <f a c>8_\markup \center-column {"f"}  } | } \break
+  r1 | r1 | \repeat unfold 2 { r8 <f a c>8_\markup \center-column {"f"}  } 
+  \repeat unfold 2 { r8 <c e g>8_\markup \center-column {"c"}  } 
+  \repeat unfold 2 { r8 <c e a>8_\markup \center-column {"am"}  } 
+  \repeat unfold 2 { r8 <c e g>8_\markup \center-column {"c"}  } | \break
+  \repeat unfold 2 { r8 <f a c>8_\markup \center-column {"f"}  } 
+  r8 <d fis a c>16_\markup \center-column {"d7"} <c e g>16_\markup \center-column {"c"} r8 
+  <c e g>8_\markup \center-column {"c"} |
+  <d g h>4_\markup \center-column {"g"} <g h>4 <d f g h>4_\markup \center-column {"g7"} r4 | \break
 }
   
 
@@ -56,14 +98,42 @@ bass = \relative c {
    g'8_\markup {"Bee"} g16_\markup {"bi"} g_\markup {"bi"} g_\markup {"bi"} g8_\markup {"bee"} g16_\markup {"bi"} 
    g8_\markup {"bee"} g_\markup {"bom"} e_\markup {"bom"} f_\markup {"bom"} | c4 g c8 g a h | \break
    c4 g c8 g a h | a8 a e8. a16 a a e8 e e | a a e e16 a8 a16 e8 a g | f8 f c'8. f,16~ f f f8 c' r | \break
+   f,8 f c'8. f,16~ f f f8 f fis | g r8 r4 r2 | 
+   g'8_\markup {"Bee"} g16_\markup {"bi"} g_\markup {"bi"} g_\markup {"bi"} g8_\markup {"bee"} g16_\markup {"bi"} 
+   g8_\markup {"bee"} g,_\markup {"bom"} a_\markup {"bom"} h_\markup {"bom"} | f'4 c a'8 g e c | \break
+   a4 c a8 g g4 | f' f d d | g g\glissando g,8 g a h | c4 g c8 g a h | \break
+   c4 g c8 g c h| a a e8. a16 ~ a a e8 e e | a a e e16 a8 a16 e8 a g | f8 f c'8. f,16~ f f f8 c' r |  \break
+   f,8 f c'8. f,16~ f f f8 f fis | g r8 r4 r2 | 
+   g'8_\markup {"Bee"} g16_\markup {"bi"} g_\markup {"bi"} g_\markup {"bi"} g8_\markup {"bee"} g16_\markup {"bi"} 
+   g8_\markup {"bee"} g,_\markup {"bom"} a_\markup {"bom"} h_\markup {"bom"} | c4 g c8 g a h | \break
+   c4 g c8 g c h | a8 a e8. a16 a a e8 e e | a a e e16 a8 a16 e8 a g | f8 f c'8. f,16~ f f f8 c' r | \break
+   f,8 f c'8. f,16~ f f f8 f fis | g r8 r4 r2 | 
+   g'8_\markup {"Bee"} g16_\markup {"bi"} g_\markup {"bi"} g_\markup {"bi"} g8_\markup {"bee"} g16_\markup {"bi"} 
+   g8_\markup {"bee"} g,_\markup {"bom"} a_\markup {"bom"} h_\markup {"bom"} | 
+   \improvisationOn d4 d d d \improvisationOff | \break
+   \improvisationOn d4 d d d \improvisationOff | r1 | r2 r4 r | 
+   \repeat unfold 2 { \improvisationOn d4 d d d \improvisationOff | } \break
+   f,8_\markup {"Bum"} f16_\markup {"ba"} f_\markup {"ba"} a8_\markup {"Bum"} a16_\markup {"ba"} a_\markup {"ba"} 
+   c8_\markup {"Bum"} c16_\markup {"ba"} c_\markup {"ba"} e8_\markup {"Bum"} e16_\markup {"ba"} 16_\markup {"ba"} |
+   d8 d16 d8 d16 d8 d r g, ges | f4 c' a'8 g e c| a4 c a8 g g4 | \break  
+   f'4 f d d | g2 \glissando g,8 g a h | \break
 }
 
 clarinet =  \relative c'' {
   \key d \major
-  r1 | r1 | g8-> r r4 g8-> r r4 | g8-> r8 g8-> r8 g8-> r8 g8-> r8 | a2. \mp ~ a8 a-. | \break
+  r1 | r1 | g8-^ r r4 g8-^ r r4 | g8-^ r8 g8-^ r8 g8-^ r8 g8-^ r8 | a2. \mp ~ a8 a-. | \break
   a2. ~ a8 a-. |d,2. ~ d8 d-. | d2. ~ d8 d-. |  d2. ~ d8 d-. | \break
   d2. ~ d8 d-. | a'8 r r4 r2 | r1 | a2. ~ a8 a-. | \break
   a2. ~ a8 a-. | d,2. ~ d8 d-. | d2. ~ d8 d-. | d2. ~ d8 d-. | \break
+  d2. ~ d8 d-. | a'8 r r4 r2 | r1 | r8 h'16 h r8 h8 r fis16 fis r8 fis | \break
+  d,8-. d-- r d-. d2--| g'2 gis | e,4-. e-. e-- r | a2.~a8 8-.| \break  
+  a2. ~ a8 a-. |d,2. ~ d8 d-. | d2. ~ d8 d-. |  d2. ~ d8 d-. | \break
+  d2. ~ d8 d-. | a'8 r r4 r2 | r1 |  a8.-.\mp a16-^ ~ a4 a8.-. a16-^ ~ a4 | \break
+  a8.-. a16-^ ~ a4 a8.-. a16-^ ~ a4 | d,8.-. d16-^ ~ d4 d8.-. d16-^ ~ d4| \repeat unfold 2 { d8.-. d16-^ ~ d4 d8.-. d16-^ ~ d4| } \break
+  r8 \< h' h d d g g h  \! | a,8 r8 r4 r2 | g8-^ r g-^ r g-^ r g-^ r |  a2. \mp ~a8 a-. | \break 
+  a2. ~ a8 a-.| d,2. ~ d8 d-.| d2. ~ d8 d-. | d2. ~ d8 d-. |d2. ~ d8 d-. |\break
+  g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r| d8-.d-- r d-. d2--| d8-.d-- r d-. d2--| \break
+  h'2 gis | e4-. e-. e-- r | \break
   
 }
 
@@ -72,6 +142,15 @@ sax = \relative c'' {
   r8 e d c e d c h | r c h c h8. a16 ~ a4 | r8 c h a c c h a | r8 a g a g8. f16~ f4 | \break
   r8 f f a a4 c | h8 g16 g g4 g8. g16 g8 r8 | r1 | r4 d'8 e d8. c16 ~ c4 | \break
   r4 d8 c e d c h | r8 c h c h8. a16 a4 | r8 c h a c c h a | r8 a g a g8. g16~ g4 | \break
+  f8 f f a a a c c | h g16 g g4 g8. g16 g8 r| r1 | \tuplet 3/2 { r8 c c4 c } e8 d c4-. | \break
+  c8 a16 c r8 c a16 g~ g4. | a4 a c a | h d8. d16 g8 g e d | r8 e d e d8. c16~ c4 |\break 
+  r8 e d c e d c h | r4 c8 c h8. a16 ~ a4 | r8 c h a c c h( a) | r8 a g a g8. f16~ f4 | \break
+  r8 f f a a c c c | h8 g16 g g4 g8. g16 g8 r8 | r1 | r8 e'8 \f d e d8. c16 ~ c4 | \break
+  r8 e d c e d c h | r4 c8 c h8. a16 ~ a4 | r8 c h a c c h( a) | r8 a g a g8. f16~ f4 | \break
+  r8 f f a a c c c | h8 g16 g g4 g8. g16 g8 r8 | g8 r8 r4 r2 | r1 | \break
+  r1 | \repeat unfold 4 { \improvisationOn b4 b b b \improvisationOff | } \break
+  f8 f16 f a8 a16 a c8 c16 c e8 e16 e | r1 |  \tuplet 3/2 { r8 c c4 c } e8 d c4-.|c8 a16 c r8 c a16 g~ g4.|\break
+  a4 a c a | h d8. d16 g8 g e d | \break
 }
 
 metronomMidi = {
@@ -125,8 +204,8 @@ metronomMidi = {
 	}
   >>
   \layout {
-	indent = 2\cm       % Einzug der ersten Zeile
-    short-indent = 2\cm % Einzug aller Folgesysteme (muss gleich sein!)
+	indent = 1\cm       % Einzug der ersten Zeile
+    short-indent = 1\cm % Einzug aller Folgesysteme (muss gleich sein!)
   }
 }
 

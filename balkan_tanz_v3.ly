@@ -53,7 +53,7 @@ clarinet = \relative c' {
 
 sax = \relative c' {
 	f'8 r f r f r e8( d8) | a'4( g) r8 g8( a4) | g8 r g r g r f8( e) | e4( d) \acciaccatura e8 d2 | \break
-	c'8 r c r c r d( a) | a4( d,) d2 | f8 r e8( d e) r f8( g) | a2. r4 | \break
+	c'8 r c r c r d( a) | a4( d,) d2 | f8 r d8 d e r f8( g) | a2. r4 | \break
 	r8 c8 r c r c b( a) | r b r b r b a8( g) | r a r a r a g8( f) | e2\<( a2)\!\f \break
 	r8 f r f r f f( c) | r d r d r d d( b)	| r8 c g( f) r g f( c) | d2 r2 | \break
 }
