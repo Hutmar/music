@@ -28,21 +28,21 @@ global = {
 akkordeon = \relative c''' {
   r1 | r1 | g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r | e2. \mp ~e8 e-.| \break
   e2. ~e8 e-.| e2. ~e8 e-.| e2. ~e8 e-.|  a2. ~a8 a-.| \break
-  a2. ~a8 a-.| d8 r r4 r2 | r1 | e,2. ~e8 e-. | \break
+  a2. ~a8 a-.| d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8 | r1 | e,2. ~e8 e-. | \break
   e2. ~e8 e-. |e2. ~e8 e-. |e2. ~e8 e-. |a2. ~a8 a-. | \break
-  a2. ~a8 a-.| d8 r r4 r2 | r1 | r8 c r c r g r g | \break
-  e8-. e-- r8 e-. e2-- | a2 a2 | h4-. h-. h-- r |  e,2. ~e8 e-.| \break 
+  a2. ~a8 a-.| d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8  | r1 | r8 c r c r g r g | \break
+  e8-. e-- r8 e-. e2-- | a2 a2 | h4-._\markup {"hi"} h-._\markup {"yi-y"} h--_\markup {"yi yi"} r_\markup {"yi yi"} |  e,2. ~e8 e-.| \break 
   e2. ~e8 e-.|e2. ~e8 e-.|e2. ~e8 e-.|a2. ~a8 a-.|\break
-  a2. ~a8 a-.| d8 r r4 r2 | r1 | e,8.-.\mp e16-> ~ e4 e8.-. e16-> ~ e4 | \break
+  a2. ~a8 a-.|  d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8 | r1 | e,8.-.\mp e16-^ ~ e4 e8.-. e16-^ ~ e4 | \break
   \repeat unfold 3 { e8.-.\mp e16-> ~ e4 e8.-. e16-> ~ e4 |} a8.-. a16-^ ~ a4 a8.-. a16-^ ~ a4 |\break
-  r8 \< c, c f f a a c  \! | d8 r8 r4 r2 | g,8-^ r g-^ r g-^ r g-^ r |  e2. \mp ~e8 e-. |\break
+  r8 \< c, c f f a a c  \! |  d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8 | g,8-^ r g-^ r g-^ r g-^ r |  e2. \mp ~e8 e-. |\break
   e2. ~e8 e-.| e2. ~e8 e-.| e2. ~e8 e-.|  a2. ~a8 a-.|a2. ~a8 a-.| \break
   g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r |a-. a-- r a-. g2--|e8-. e-- r e-. e2--|\break
-  c'2 a2 | h4-. h-. h-- r|  e,2. \mp ~e8 e-.|  e2. ~e8 e-.| \break
+  c'2 a2 | h4-._\markup {"hi"} h-._\markup {"yi-y"} h--_\markup {"yi yi"} r_\markup {"yi yi"}|  e,2. \mp ~e8 e-.|  e2. ~e8 e-.| \break
   e2. ~e8 e-.| e2. ~e8 e-.|  a2. ~a8 a-.| a2. ~a8 a-.| \break
-  d8 r r4 r2 | r1 | e,2. ~e8 e-. | e2. ~e8 e-. | \break
+   d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8 | r1 | e,2. ~e8 e-. | e2. ~e8 e-. | \break
   e2. ~e8 e-. | e2. ~e8 e-.| a8.-. a16-^ ~ a4 a8.-. a16-^ ~ a4 | r8 \< c, c f f a a c  \! | \break
-  d8 r r4 r2 | g,8-^ r g-^ r g-^ r g-^ r | e2. ~e8 e-. | e2. ~e8 e-. | r1 | \break
+   d8 r8_\markup {"bi bi"} r4_\markup {"bee"} r8_\markup {"bop"} r8_\markup {"b"} r8_\markup {"bop"} r8 | g,8-^ r g-^ r g-^ r g-^ r | e2. ~e8 e-. | e2. ~e8 e-. | r1 | \break
   r1 | g8-^ r r4 g8-^ r r4 | g8-^ r g-^ r g-^ r g-^ r  | c2.~c8 c8-.| r1 | \break
   r1 | r1 | r1 | r1| h8 g16 g g4 g8. g16 g8 r8 | \break
   g16 g8 g16 g g8 g16 g8 r8 r4| c,4 c e8 d16 c~c4| c8 a16 c r8 c8 a16 g16~g8~g4| a4 a c a | h d8. d16 g8 g e d|\break
